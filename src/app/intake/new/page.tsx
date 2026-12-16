@@ -1,10 +1,10 @@
 
 export default function IntakePage() {
   return (
-    <main className="min-h-screen bg-gray-100 p-8 text-black">
+    <main className="min-h-screen bg-[#F5F0E6] p-8 text-[#173B63]">
       <h1 className="text-3xl font-bold">Shell Intake</h1>
 
-      <p className="mb-8 mt-2 text-gray-700">
+      <p className="mb-8 mt-2 text-[#64748B]">
         Record newly collected lobster shells.
       </p>
 
@@ -17,7 +17,7 @@ export default function IntakePage() {
             <input
               type="text"
               placeholder="Enter supplier name"
-              className="w-full rounded-lg border p-3"
+              className="w-full rounded-lg border border-[#E8DCC5] p-3 text-[#173B63] outline-none focus:border-[#4C78A8]"
             />
           </div>
 
@@ -26,7 +26,7 @@ export default function IntakePage() {
             <input
               type="number"
               placeholder="Enter weight"
-              className="w-full rounded-lg border p-3"
+              className="w-full rounded-lg border border-[#E8DCC5] p-3 text-[#173B63] outline-none focus:border-[#4C78A8]"
             />
           </div>
 
@@ -34,7 +34,7 @@ export default function IntakePage() {
             <label className="mb-2 block font-medium">Collection Date</label>
             <input
               type="date"
-              className="w-full rounded-lg border p-3"
+              className="w-full rounded-lg border border-[#E8DCC5] p-3 text-[#173B63] outline-none focus:border-[#4C78A8]"
             />
           </div>
 
@@ -43,13 +43,13 @@ export default function IntakePage() {
             <textarea
               placeholder="Additional information..."
               rows={4}
-              className="w-full rounded-lg border p-3"
+              className="w-full rounded-lg border border-[#E8DCC5] p-3 text-[#173B63] outline-none focus:border-[#4C78A8]"
             />
           </div>
 
           <button
             type="button"
-            className="rounded-lg bg-green-800 px-6 py-3 font-semibold text-white hover:bg-green-900"
+            className="rounded-lg bg-[#173B63] px-6 py-3 font-semibold text-white hover:bg-[#315579]"
           >
             Submit Batch
           </button>

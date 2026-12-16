@@ -12,9 +12,9 @@ const stages = [
 
 export default function BatchDetailsPage() {
   return (
-    <main className="min-h-screen bg-gray-100 p-8 text-black">
+    <main className="min-h-screen bg-[#F5F0E6] p-8 text-[#173B63]">
       <h1 className="text-3xl font-bold">Batch Details</h1>
-      <p className="mb-8 mt-2 text-gray-700">
+      <p className="mb-8 mt-2 text-[#64748B]">
         View batch information and processing history.
       </p>
 
@@ -33,7 +33,7 @@ export default function BatchDetailsPage() {
         <div className="space-y-4">
           {stages.map((stage, index) => (
             <div key={stage} className="flex items-center gap-3">
-              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-green-800 text-white">
+              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#173B63] text-white">
                 {index + 1}
               </span>
               <p className="font-medium">{stage}</p>

@@ -25,9 +25,9 @@ const orders = [
 
 export default function OrdersPage() {
   return (
-    <main className="min-h-screen bg-gray-100 p-8 text-black">
+    <main className="min-h-screen bg-[#F5F0E6] p-8 text-[#173B63]">
       <h1 className="text-3xl font-bold">Orders</h1>
-      <p className="mb-8 mt-2 text-gray-700">
+      <p className="mb-8 mt-2 text-[#64748B]">
         Manage buyer orders and shipments.
       </p>
 
@@ -36,8 +36,8 @@ export default function OrdersPage() {
 
         <div className="overflow-x-auto">
           <table className="w-full text-left text-sm">
-            <thead>
-              <tr className="border-b text-gray-700">
+            <thead className="bg-[#173B63] text-white">
+              <tr>
                 <th className="p-3">Order ID</th>
                 <th className="p-3">Buyer</th>
                 <th className="p-3">Lot</th>
@@ -48,12 +48,24 @@ export default function OrdersPage() {
 
             <tbody>
               {orders.map((order) => (
-                <tr key={order.id} className="border-b">
+                <tr key={order.id} className="border-b border-[#E8DCC5]">
                   <td className="p-3 font-medium">{order.id}</td>
                   <td className="p-3">{order.buyer}</td>
                   <td className="p-3">{order.lot}</td>
                   <td className="p-3">{order.quantity}</td>
-                  <td className="p-3">{order.status}</td>
+                  <td className="p-3">
+                    <span
+                      className={`rounded-[10px] px-3 py-1 text-xs font-semibold ${
+                        order.status === "Received"
+                          ? "bg-green-100 text-green-800"
+                          : order.status === "Shipped"
+                            ? "bg-blue-100 text-blue-800"
+                            : "bg-amber-100 text-amber-800"
+                      }`}
+                    >
+                      {order.status}
+                    </span>
+                  </td>
                 </tr>
               ))}
             </tbody>

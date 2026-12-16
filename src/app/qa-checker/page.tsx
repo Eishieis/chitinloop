@@ -1,10 +1,10 @@
 
 export default function QACheckerPage() {
   return (
-    <main className="min-h-screen bg-gray-100 p-8 text-black">
+    <main className="min-h-screen bg-[#F5F0E6] p-8 text-[#173B63]">
       <h1 className="text-3xl font-bold">AI Quality Check</h1>
 
-      <p className="mb-8 mt-2 text-gray-700">
+      <p className="mb-8 mt-2 text-[#64748B]">
         Upload lobster shell photos for quality assessment.
       </p>
 
@@ -14,10 +14,10 @@ export default function QACheckerPage() {
         <input
           type="file"
           accept="image/*"
-          className="w-full rounded-lg border p-4"
+          className="w-full rounded-lg border border-[#E8DCC5] p-4"
         />
 
-        <div className="mt-6 rounded-lg bg-green-50 p-5">
+        <div className="mt-6 rounded-lg bg-[#F5F0E6] p-5">
           <h3 className="font-bold">Quality Grades</h3>
           <ul className="mt-3 space-y-2 text-sm">
             <li>Grade A — High quality</li>
@@ -27,13 +27,13 @@ export default function QACheckerPage() {
           </ul>
         </div>
 
-        <p className="mt-5 text-sm text-gray-600">
+        <p className="mt-5 text-sm text-[#64748B]">
           Every AI grading result must be reviewed by a QA operator.
         </p>
 
         <button
           type="button"
-          className="mt-5 rounded-lg bg-green-800 px-6 py-3 text-white"
+          className="mt-5 rounded-lg bg-[#173B63] px-6 py-3 font-semibold text-white hover:bg-[#315579]"
         >
           Check Image
         </button>

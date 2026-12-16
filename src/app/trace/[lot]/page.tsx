@@ -9,9 +9,9 @@ const history = [
 
 export default function TracePage() {
   return (
-    <main className="min-h-screen bg-gray-100 p-8 text-black">
+    <main className="min-h-screen bg-[#F5F0E6] p-8 text-[#173B63]">
       <h1 className="text-3xl font-bold">Lot Traceability</h1>
-      <p className="mb-8 mt-2 text-gray-700">
+      <p className="mb-8 mt-2 text-[#64748B]">
         Follow a chitosan lot from shell collection to release.
       </p>
 
@@ -27,10 +27,10 @@ export default function TracePage() {
 
         <div className="space-y-5">
           {history.map((item, index) => (
-            <div key={index} className="border-l-4 border-green-800 pl-4">
+            <div key={index} className="border-l-4 border-[#173B63] pl-4">
               <h3 className="font-bold">{item.stage}</h3>
-              <p className="text-sm text-gray-700">{item.location}</p>
-              <p className="text-sm text-gray-500">{item.date}</p>
+              <p className="text-sm text-[#64748B]">{item.location}</p>
+              <p className="text-sm text-[#64748B]">{item.date}</p>
             </div>
           ))}
         </div>

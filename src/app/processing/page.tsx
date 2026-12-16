@@ -8,10 +8,10 @@ const stages = [
 
 export default function ProcessingPage() {
   return (
-    <main className="min-h-screen bg-gray-100 p-8 text-black">
+    <main className="min-h-screen bg-[#F5F0E6] p-8 text-[#173B63]">
       <h1 className="text-3xl font-bold">Processing</h1>
 
-      <p className="mb-8 mt-2 text-gray-700">
+      <p className="mb-8 mt-2 text-[#64748B]">
         Monitor lobster shell production stages.
       </p>
 
@@ -22,16 +22,22 @@ export default function ProcessingPage() {
           {stages.map((stage) => (
             <div
               key={stage.name}
-              className="flex flex-wrap items-center justify-between gap-3 border-b p-4"
+              className="flex flex-wrap items-center justify-between gap-3 border-b border-[#E8DCC5] p-4"
             >
               <div>
                 <h3 className="font-semibold">{stage.name}</h3>
-                <p className="text-sm text-gray-600">
+                <p className="text-sm text-[#64748B]">
                   {stage.batches} batches
                 </p>
               </div>
 
-              <span className="rounded-full bg-green-100 px-4 py-2 text-sm text-green-900">
+              <span
+                className={`rounded-[10px] px-4 py-2 text-sm font-semibold ${
+                  stage.status === "In Progress"
+                    ? "bg-blue-100 text-blue-800"
+                    : "bg-amber-100 text-amber-800"
+                }`}
+              >
                 {stage.status}
               </span>
             </div>

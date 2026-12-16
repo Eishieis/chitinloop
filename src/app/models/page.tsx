@@ -18,9 +18,9 @@ const models = [
 
 export default function ModelsPage() {
   return (
-    <main className="min-h-screen bg-gray-100 p-8 text-black">
+    <main className="min-h-screen bg-[#F5F0E6] p-8 text-[#173B63]">
       <h1 className="text-3xl font-bold">AI Models</h1>
-      <p className="mb-8 mt-2 text-gray-700">
+      <p className="mb-8 mt-2 text-[#64748B]">
         View AI model versions and performance.
       </p>
 
@@ -29,8 +29,8 @@ export default function ModelsPage() {
 
         <div className="overflow-x-auto">
           <table className="w-full text-left text-sm">
-            <thead>
-              <tr className="border-b text-gray-700">
+            <thead className="bg-[#173B63] text-white">
+              <tr>
                 <th className="p-3">Model ID</th>
                 <th className="p-3">Name</th>
                 <th className="p-3">Version</th>
@@ -41,12 +41,22 @@ export default function ModelsPage() {
 
             <tbody>
               {models.map((model) => (
-                <tr key={model.id} className="border-b">
+                <tr key={model.id} className="border-b border-[#E8DCC5]">
                   <td className="p-3">{model.id}</td>
                   <td className="p-3">{model.name}</td>
                   <td className="p-3">{model.version}</td>
                   <td className="p-3">{model.accuracy}</td>
-                  <td className="p-3">{model.status}</td>
+                  <td className="p-3">
+                    <span
+                      className={`rounded-[10px] px-3 py-1 text-xs font-semibold ${
+                        model.status === "Active"
+                          ? "bg-green-100 text-green-800"
+                          : "bg-gray-100 text-gray-700"
+                      }`}
+                    >
+                      {model.status}
+                    </span>
+                  </td>
                 </tr>
               ))}
             </tbody>

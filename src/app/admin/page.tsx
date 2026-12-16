@@ -22,9 +22,9 @@ const users = [
 
 export default function AdminPage() {
   return (
-    <main className="min-h-screen bg-gray-100 p-8 text-black">
+    <main className="min-h-screen bg-[#F5F0E6] p-8 text-[#173B63]">
       <h1 className="text-3xl font-bold">Administration</h1>
-      <p className="mb-8 mt-2 text-gray-700">
+      <p className="mb-8 mt-2 text-[#64748B]">
         Manage system users and their roles.
       </p>
 
@@ -33,8 +33,8 @@ export default function AdminPage() {
 
         <div className="overflow-x-auto">
           <table className="w-full text-left text-sm">
-            <thead>
-              <tr className="border-b text-gray-700">
+            <thead className="bg-[#173B63] text-white">
+              <tr>
                 <th className="p-3">Name</th>
                 <th className="p-3">Email</th>
                 <th className="p-3">Role</th>
@@ -43,7 +43,7 @@ export default function AdminPage() {
 
             <tbody>
               {users.map((user) => (
-                <tr key={user.id} className="border-b">
+                <tr key={user.id} className="border-b border-[#E8DCC5]">
                   <td className="p-3 font-medium">{user.name}</td>
                   <td className="p-3">{user.email}</td>
                   <td className="p-3">{user.role}</td>

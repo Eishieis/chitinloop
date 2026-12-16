@@ -7,9 +7,9 @@ const suppliers = [
 
 export default function SuppliersPage() {
   return (
-    <main className="min-h-screen bg-gray-100 p-8 text-black">
+    <main className="min-h-screen bg-[#F5F0E6] p-8 text-[#173B63]">
       <h1 className="text-3xl font-bold">Suppliers</h1>
-      <p className="mb-8 mt-2 text-gray-700">
+      <p className="mb-8 mt-2 text-[#64748B]">
         Manage registered lobster shell suppliers.
       </p>
 
@@ -18,16 +18,17 @@ export default function SuppliersPage() {
 
         <div className="overflow-x-auto">
           <table className="w-full text-left text-sm">
-            <thead>
-              <tr className="border-b text-gray-700">
+            <thead className="bg-[#173B63] text-white">
+              <tr>
                 <th className="p-3">Supplier</th>
                 <th className="p-3">Location</th>
                 <th className="p-3">Shell Batches</th>
               </tr>
             </thead>
+
             <tbody>
               {suppliers.map((supplier) => (
-                <tr key={supplier.id} className="border-b">
+                <tr key={supplier.id} className="border-b border-[#E8DCC5]">
                   <td className="p-3 font-medium">{supplier.name}</td>
                   <td className="p-3">{supplier.location}</td>
                   <td className="p-3">{supplier.batches}</td>
